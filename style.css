@@ -1,0 +1,308 @@
+:root {
+--bg-main: #090b0f;
+--bg-alt: #0d1117;
+--bg-card: #121820;
+--bg-card-inner: #0b0f14;
+--border-subtle: rgba(102, 114, 107, 0.28);
+--accent-red: #f50000;
+--accent-red-soft: #ff0000;
+--accent-glow: rgba(220, 38, 38, 0.35);
+--text-main: #f8fafc;
+--text-muted: #94a3b8;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+background-color: var(--bg-main);
+color: var(--text-main);
+overflow-x: hidden;
+}
+
+body.light-mode {
+--bg-main: #f8fafc;
+--bg-alt: #ffffff;
+--bg-card: #ffffff;
+--bg-card-inner: #f1f5f9;
+--border-subtle: rgba(15, 23, 42, 0.12);
+--text-main: #0f172a;
+--text-muted: #475569;
+}
+
+/* Navbar */
+.custom-nav {
+background: rgba(9, 11, 15, 0.86);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+border-bottom: 1px solid var(--border-subtle);
+}
+
+body.light-mode .custom-nav {
+background: rgba(255, 255, 255, 0.88);
+}
+
+.nav-brand-text,
+.nav-menu-icon {
+color: var(--text-main) !important;
+}
+
+.brand-badge {
+width: 36px;
+height: 36px;
+border-radius: 10px;
+background-color: var(--accent-red);
+color: #ffffff;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+font-weight: 800;
+font-size: 0.85rem;
+}
+
+.nav-link {
+color: var(--text-muted) !important;
+font-size: 0.9rem;
+font-weight: 500;
+transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+color: var(--accent-red-soft) !important;
+}
+
+/* Sections */
+.hero-section {
+background: radial-gradient(circle at top right, rgba(220, 38, 38, 0.16), transparent 45%),
+var(--bg-main);
+}
+
+.alt-section {
+background-color: var(--bg-alt);
+border-top: 1px solid var(--border-subtle);
+}
+
+.main-section {
+background-color: var(--bg-main);
+border-top: 1px solid var(--border-subtle);
+}
+
+.eyebrow {
+font-size: 0.72rem;
+font-weight: 700;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+color: var(--accent-red-soft);
+}
+
+.gradient-name {
+background: linear-gradient(135deg, #fb0000 0%, #fd0000 100%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+.hero-bio {
+max-width: 580px;
+line-height: 1.7;
+}
+
+.status-pill {
+display: inline-flex;
+align-items: center;
+gap: 0.5rem;
+padding: 0.35rem 0.85rem;
+border-radius: 50rem;
+font-size: 0.75rem;
+font-weight: 600;
+background: rgba(16, 185, 129, 0.12);
+color: #34d399;
+border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.status-dot {
+width: 7px;
+height: 7px;
+border-radius: 50%;
+background-color: #10b981;
+}
+
+/* Cards & Images */
+.inspo-card {
+background-color: var(--bg-card);
+border: 1px solid var(--border-subtle);
+border-radius: 1rem;
+transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.inspo-card:hover {
+border-color: rgba(220, 38, 38, 0.55);
+}
+
+.stat-box {
+background-color: var(--bg-card-inner);
+border: 1px solid var(--border-subtle);
+border-radius: 0.75rem;
+padding: 0.75rem 0.5rem;
+text-align: center;
+}
+
+.stat-num {
+font-size: 1.15rem;
+font-weight: 700;
+color: var(--accent-red-soft);
+}
+
+.stat-label {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.avatar-thumb {
+    width: 64px;
+    height: 64px;
+    border-radius: 1rem;
+    object-fit: cover;
+    border: 2px solid var(--accent-red);
+    box-shadow: 0 0 16px var(--accent-glow);
+}
+
+.profile-note {
+    background: rgba(220, 38, 38, 0.08);
+    border: 1px solid rgba(220, 38, 38, 0.25);
+}
+
+.about-photo {
+    width: 100%;
+    max-width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 1rem;
+    border: 2px solid var(--border-subtle);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.about-copy {
+    line-height: 1.8;
+}
+
+.edu-copy {
+    line-height: 1.7;
+}
+
+.edu-list {
+    line-height: 2;
+}
+
+.card-divider {
+    border-top: 1px solid var(--border-subtle);
+}
+
+/* Badges & Tags */
+.badge-red-soft {
+    background-color: rgba(220, 38, 38, 0.18);
+    color: var(--accent-red-soft);
+}
+
+.icon-box {
+    width: 36px;
+    height: 36px;
+    border-radius: 0.65rem;
+    background: rgba(220, 38, 38, 0.14);
+    color: var(--accent-red-soft);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pill-tag {
+    background-color: var(--bg-card-inner);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.5rem;
+    padding: 0.32rem 0.7rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn-red {
+    background-color: var(--accent-red);
+    color: #ffffff;
+    border: 1px solid var(--accent-red);
+    border-radius: 0.75rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.6rem 1.2rem;
+}
+
+.btn-red:hover {
+    background-color: #f80202;
+    border-color: #b91c1c;
+    color: #ffffff;
+}
+
+.btn-dark-outline {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.75rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.6rem 1.2rem;
+}
+
+.btn-dark-outline:hover {
+    border-color: var(--accent-red);
+    color: var(--accent-red-soft);
+}
+
+.filter-pill {
+    border-radius: 0.55rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.38rem 0.85rem;
+}
+
+.filter-pill.active-filter {
+    background-color: var(--accent-red);
+    color: #ffffff;
+    border-color: var(--accent-red);
+}
+
+/* Contact & Modal */
+.social-row {
+    color: var(--text-main);
+}
+
+.dark-input {
+    background-color: var(--bg-card-inner);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-main);
+    border-radius: 0.65rem;
+    font-size: 0.875rem;
+}
+
+.dark-input:focus {
+    background-color: var(--bg-card-inner);
+    color: var(--text-main);
+    border-color: var(--accent-red);
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.22);
+}
+
+.custom-modal {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--accent-red);
+}
+
+.modal-copy {
+    line-height: 1.7;
+}
+
+.muted-copy {
+    color: var(--text-muted);
+}
